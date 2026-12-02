@@ -26,7 +26,7 @@ export function VerdictCard({ record, recordKey }: VerdictCardProps) {
           {record.banglaExplanation}
         </p>
         <div className="mt-4 border-t border-line pt-4">
-          <ListenButton />
+          <ListenButton key={record.id} id={record.id} />
         </div>
       </div>
 
