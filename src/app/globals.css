@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: #0e8a7e;
+  --brand-2: #0a6b62;
+  --brand-3: #08514a;
+  --ink: #0c3b38;
+  --ink-2: #0a2e2c;
+  --paper: #fbfaf7;
+  --paper-2: #f0eee8;
+  --accent: #f2a516;
+  --soft: #4f615e;
+  --soft-light: #bfd4d1;
+  --line: #e2ded4;
+  --danger: #c0392b;
+  --safe: #2e7d5b;
+}
+
+html,
+body {
+  background: var(--paper-2);
+  color: var(--ink);
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Bangla needs more vertical room than Latin; keep it readable. */
+:lang(bn) {
+  line-height: 1.6;
+}
+
+/* Quiet scrollbars inside the phone frame. */
+.phone-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
