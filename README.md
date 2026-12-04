@@ -6,8 +6,8 @@ Mahmud Hassan Omi (lead) · Muhammad Milon · Ebratul Shahrier · Sagor Chandra 
 | | |
 |---|---|
 | Live mockup | [aethermind.acllubricants.com](https://aethermind.acllubricants.com) |
-| Pitch deck | `<add Google Drive link>` |
-| Video pitch | `<add YouTube link>` |
+| Pitch deck | [Google Drive](https://drive.google.com/file/d/1fEd_tvyK8rr_AquPg-QT9-cpqD_JgzxF/view?usp=drive_link) |
+| Video pitch | [YouTube](https://youtu.be/jf8bNy8cFIE) |
 | SDG targets | 8.10 · 10.2 · 16.4 ([how we measure them](docs/IMPACT_AND_MARKET.md)) |
 
 ## For judges: a 60-second tour
